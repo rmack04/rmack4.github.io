@@ -4,25 +4,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Primary documentation, standards, and learning resources used to research web servers and HTTP.">
     <title>References and Resources</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>References and Resources</h1>
-        <p>Web Server Research and Learning Websites</p>
+    <!-- A shared header and navigation keep the experience consistent on every page. -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Web Servers Explained</a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="Topic1.html">History</a>
+                <a href="Topic2.html">How It Works</a>
+                <a href="concepts.html">Key Concepts</a>
+                <a href="reference.html" aria-current="page">References</a>
+                <a href="about.html">About Me</a>
+                <a href="Quiz.html">Quiz</a>
+            </nav>
+        </div>
     </header>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="Topic1.html">History</a>
-        <a href="Topic2.html">How It Works</a>
-        <a href="concepts.html">Key Concepts</a>
-        <a href="reference.html">References</a>
-        <a href="about.html">About Me</a>
-    </nav>
 
     <main>
 
@@ -30,13 +33,12 @@
             <h2>Introduction</h2>
 
             <p>
-                These are some of the websites that
-                helped me understand web servers and
-                how they work. I used my research from
-                Assignment 1 to help create this website.
-                These resources explain web server history,
-                HTTP communication, security, and other
-                important information about web servers.
+                The research pages draw on standards and first-party project
+                documentation for protocol behavior and project history.
+                Tutorials and security guidance are included as additional
+                explanations. Protocol specifications describe intended
+                behavior; individual server implementations may differ in
+                configuration and supported features.
             </p>
         </section>
 
@@ -44,54 +46,106 @@
             <h2>Web Server Research References</h2>
 
             <ol>
-                <li>
+                <li id="apache">
                     <strong>Apache HTTP Server</strong>
                     <p>
-                        This website explains Apache and
-                        how its web server software works.
+                        Official Apache HTTP Server documentation, including
+                        configuration, modules, and project information.
                     </p>
                     <a href="https://httpd.apache.org/docs/">
                         Apache Documentation
                     </a>
                 </li>
 
-                <li>
+                <li id="nginx">
                     <strong>Nginx</strong>
                     <p>
-                        This website explains Nginx and
-                        how it handles website requests,
-                        connections, and server traffic.
+                        Official Nginx documentation for its HTTP server,
+                        reverse-proxy, and load-balancing features.
                     </p>
                     <a href="https://nginx.org/en/docs/">
                         Nginx Documentation
                     </a>
                 </li>
 
-                <li>
+                <li id="http">
                     <strong>MDN Web Docs</strong>
                     <p>
-                        This resource explains HTTP and
-                        how browsers communicate with
-                        web servers.
+                        MDN's practical overview of HTTP requests, responses,
+                        methods, headers, and status codes.
                     </p>
                     <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview">
                         HTTP Overview
                     </a>
                 </li>
 
-                <li>
-                    <strong>W3Techs</strong>
+                <li id="cern">
+                    <strong>CERN: A short history of the Web</strong>
                     <p>
-                        This website provides statistics
-                        about different web server
-                        technologies used online.
+                        Background on the Web's creation and its first
+                        server and browser at CERN.
                     </p>
-                    <a href="https://w3techs.com/technologies/overview/web_server">
-                        Web Server Statistics
+                    <a href="https://home.cern/science/computing/birth-web/short-history-web">
+                        A short history of the Web
+                    </a>
+                </li>
+
+                <li id="apache-history">
+                    <strong>Apache HTTP Server: History</strong>
+                    <p>
+                        The Apache project account of its formation from
+                        patches to NCSA HTTPd and its early releases.
+                    </p>
+                    <a href="https://httpd.apache.org/ABOUT_APACHE.html">
+                        About the Apache HTTP Server Project
                     </a>
                 </li>
 
                 <li>
+                    <strong>RFC 1034: Domain Names - Concepts and Facilities</strong>
+                    <p>
+                        The foundational IETF description of the DNS name
+                        space and lookup system.
+                    </p>
+                    <a href="https://www.rfc-editor.org/rfc/rfc1034">
+                        Read RFC 1034
+                    </a>
+                </li>
+
+                <li>
+                    <strong>RFC 9110: HTTP Semantics</strong>
+                    <p>
+                        The IETF specification for HTTP methods, status codes,
+                        fields, and message semantics.
+                    </p>
+                    <a href="https://www.rfc-editor.org/rfc/rfc9110">
+                        Read RFC 9110
+                    </a>
+                </li>
+
+                <li>
+                    <strong>RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3</strong>
+                    <p>
+                        The IETF specification for TLS 1.3, which secures
+                        HTTPS connections.
+                    </p>
+                    <a href="https://www.rfc-editor.org/rfc/rfc8446">
+                        Read RFC 8446
+                    </a>
+                </li>
+
+                <li id="cdn">
+                    <strong>Cloudflare Learning Center: What is a CDN?</strong>
+                    <p>
+                        A clear explanation of CDN edge networks, caching,
+                        and how content delivery can reduce latency.
+                    </p>
+                    <a href="https://www.cloudflare.com/learning/cdn/what-is-a-cdn/">
+                        What is a CDN?
+                    </a>
+                </li>
+
+                <li id="owasp">
                     <strong>OWASP Foundation</strong>
                     <p>
                         This website explains web security

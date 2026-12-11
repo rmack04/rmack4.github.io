@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web Browser Quiz</title>
+    <meta name="description" content="Check your understanding of web-server history, HTTP, DNS, reverse proxies, and CDNs.">
+    <title>Web Server Quiz</title>
 
     <!-- Connect the CSS file -->
     <link rel="stylesheet" href="style.css">
@@ -15,28 +16,28 @@
     <header class="site-header">
         <div class="container header-inner">
             <a class="brand" href="index.html">
-                🌐 Web Browsers Explained
+                Web Servers Explained
             </a>
 
             <nav aria-label="Main navigation">
                 <a href="index.html">Home</a>
                 <a href="Topic1.html">History</a>
-                <a href="Topic2.html">How Browsers Work</a>
+                <a href="Topic2.html">How It Works</a>
                 <a href="concepts.html">Key Concepts</a>
                 <a href="reference.html">References</a>
                 <a href="about.html">About Me</a>
-                <a href="Quiz.html">Quiz</a>
+                <a href="Quiz.html" aria-current="page">Quiz</a>
             </nav>
         </div>
     </header>
 
     <main class="quiz-container">
 
-        <h1>Web Browser Knowledge Quiz</h1>
+        <h1>Web Server Knowledge Quiz</h1>
 
         <p>
             This quiz will test your understanding
-            of web browsers and how they work.
+            of web servers and how they work.
             You have 10 minutes to answer 10 questions.
             Each question is worth one point.
         </p>
@@ -51,8 +52,7 @@
             <div class="question">
                 <h3>Question 1</h3>
                 <p>
-                    What language is used to structure
-                    web pages?
+                    What protocol defines web requests and responses?
                 </p>
 
                 <input type="text" name="q1"
@@ -64,8 +64,7 @@
             <div class="question">
                 <h3>Question 2</h3>
                 <p>
-                    What is the abbreviation for
-                    a web page address?
+                    What system translates a domain name into an IP address?
                 </p>
 
                 <input type="text" name="q2"
@@ -76,21 +75,21 @@
             <!-- Question 3: Multiple choice -->
             <div class="question">
                 <h3>Question 3</h3>
-                <p>What is the purpose of a web browser?</p>
+                <p>What is a web server's primary role?</p>
 
                 <label>
                     <input type="radio" name="q3" value="a">
-                    Store computer files
+                    Manufacture computer hardware
                 </label>
 
                 <label>
                     <input type="radio" name="q3" value="b">
-                    Display websites
+                    Return requested resources to clients
                 </label>
 
                 <label>
                     <input type="radio" name="q3" value="c">
-                    Build computer hardware
+                    Translate domain names
                 </label>
             </div>
 
@@ -98,23 +97,22 @@
             <div class="question">
                 <h3>Question 4</h3>
                 <p>
-                    What converts HTML and CSS
-                    into a visual web page?
+                    What service helps a client find the IP address for a domain?
                 </p>
 
                 <label>
                     <input type="radio" name="q4" value="a">
-                    Rendering engine
+                    DNS
                 </label>
 
                 <label>
                     <input type="radio" name="q4" value="b">
-                    Keyboard
+                    TLS
                 </label>
 
                 <label>
                     <input type="radio" name="q4" value="c">
-                    Database
+                    HTTP
                 </label>
             </div>
 
@@ -122,23 +120,22 @@
             <div class="question">
                 <h3>Question 5</h3>
                 <p>
-                    What protocol is used to
-                    transfer web pages?
+                    Which protocol carries web requests and responses?
                 </p>
 
                 <label>
                     <input type="radio" name="q5" value="a">
-                    FTP
+                    DNS
                 </label>
 
                 <label>
                     <input type="radio" name="q5" value="b">
-                    SMTP
+                    HTTP
                 </label>
 
                 <label>
                     <input type="radio" name="q5" value="c">
-                    HTTP
+                    FTP
                 </label>
             </div>
 
@@ -146,23 +143,23 @@
             <div class="question">
                 <h3>Question 6</h3>
                 <p>
-                    Which are common web browser features?
+                    Which are common web-server or delivery responsibilities?
                     Select all correct answers.
                 </p>
 
                 <label>
                     <input type="checkbox" name="q6" value="a">
-                    Bookmarks
+                    Serving static files
                 </label>
 
                 <label>
                     <input type="checkbox" name="q6" value="b">
-                    Tabs
+                    Forwarding requests to an application
                 </label>
 
                 <label>
                     <input type="checkbox" name="q6" value="c">
-                    Browsing history
+                    Caching content
                 </label>
 
                 <label>
@@ -175,65 +172,64 @@
             <div class="question">
                 <h3>Question 7</h3>
                 <p>
-                    What language adds interactivity
-                    to websites?
+                    What does a reverse proxy do?
                 </p>
 
                 <label>
                     <input type="radio" name="q7" value="a">
-                    HTML
+                    Stores browser bookmarks
                 </label>
 
                 <label>
                     <input type="radio" name="q7" value="b">
-                    JavaScript
+                    Forwards client requests to origin servers
                 </label>
 
                 <label>
                     <input type="radio" name="q7" value="c">
-                    SQL
+                    Translates domain names
                 </label>
             </div>
 
             <!-- Question 8: Multiple choice -->
             <div class="question">
                 <h3>Question 8</h3>
-                <p>What is browser caching used for?</p>
+                <p>Why might a website use a CDN?</p>
 
                 <label>
                     <input type="radio" name="q8" value="a">
-                    Storing reusable website resources
+                    Delivering cacheable content from locations closer to users
                 </label>
 
                 <label>
                     <input type="radio" name="q8" value="b">
-                    Deleting websites
+                    Replacing the HTTP protocol
                 </label>
 
                 <label>
                     <input type="radio" name="q8" value="c">
-                    Blocking all internet access
+                    Guaranteeing that an application has no vulnerabilities
                 </label>
             </div>
 
             <!-- Question 9: Multiple choice -->
             <div class="question">
                 <h3>Question 9</h3>
-                <p>What does DNS help a browser do?</p>
+                <p>What does DNS help a client do?</p>
 
                 <label>
                     <input type="radio" name="q9" value="a">
-                    Change screen brightness
+                    Encrypt all web traffic
                 </label>
 
                 <label>
                     <input type="radio" name="q9" value="b">
-                    Save passwords
+                    Render HTML
                 </label>
 
                 <label>
                     <input type="radio" name="q9" value="c">
-                    Find IP addresses for domain names
+                    Find IP addresses associated with domain names
                 </label>
             </div>
 
@@ -241,18 +237,17 @@
             <div class="question">
                 <h3>Question 10</h3>
                 <p>
-                    What does HTTPS provide
-                    compared to HTTP?
+                    What protection does HTTPS add to HTTP?
                 </p>
 
                 <label>
                     <input type="radio" name="q10" value="a">
-                    Larger images
+                    Encrypted communication and server authentication
                 </label>
 
                 <label>
                     <input type="radio" name="q10" value="b">
-                    Encrypted communication
+                    Guaranteed application security
                 </label>
 
                 <label>

@@ -4,25 +4,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn how DNS, HTTP, web servers, application servers, proxies, and caches work together to deliver a website.">
     <title>How Web Servers Work</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>How Web Servers Work</h1>
-        <p>Understanding How Websites Deliver Information</p>
+    <!-- A shared header and navigation keep the experience consistent on every page. -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Web Servers Explained</a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="Topic1.html">History</a>
+                <a href="Topic2.html" aria-current="page">How It Works</a>
+                <a href="concepts.html">Key Concepts</a>
+                <a href="reference.html">References</a>
+                <a href="about.html">About Me</a>
+                <a href="Quiz.html">Quiz</a>
+            </nav>
+        </div>
     </header>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="Topic1.html">History</a>
-        <a href="Topic2.html">How Web Servers Work</a>
-        <a href="concepts.html">Key Concepts</a>
-        <a href="reference.html">References</a>
-        <a href="about.html">About Me</a>
-    </nav>
 
     <main>
 
@@ -30,21 +33,20 @@
             <h2>What Does a Web Server Do?</h2>
 
             <p>
-                A web server is responsible for
-                receiving requests from browsers
-                and returning website information.
-                When someone enters a website
-                address, the browser communicates
-                with a server to request content.
+                A web server is software that accepts HTTP requests and
+                returns HTTP responses; the same term is also used for the
+                computer or cloud service running that software. The browser
+                is a client, but phones, apps, crawlers, and other services
+                can be clients too. The protocol is specified by the
+                <a href="reference.html#http">HTTP standards</a>.
             </p>
 
             <p>
-                Web servers can deliver HTML,
-                CSS, JavaScript, images, and
-                other files. They can also send
-                requests to application servers
-                when additional processing
-                is needed.
+                A server can return a stored HTML, CSS, image, or script file.
+                For a personalized page, it may pass the request to application
+                code, which can read data and generate a response. In practice,
+                a reverse proxy or CDN may handle the request before it reaches
+                the application.
             </p>
         </section>
 
@@ -52,41 +54,45 @@
             <h2>What Happens When You Visit a Website?</h2>
 
             <p>
-                Several steps take place when
-                someone opens a website.
+                The precise path depends on the network and protocol, but a
+                typical first visit follows these stages:
             </p>
 
             <ol>
                 <li>
-                    DNS helps the browser find
-                    the IP address connected
-                    to the website name.
+                    The browser resolves the domain name through DNS to find
+                    an IP address (often using a cached result).
                 </li>
 
                 <li>
-                    The browser establishes
-                    a connection to the server.
-                    HTTPS normally uses TLS
-                    to protect communication.
+                    The client connects to the server. With HTTPS, TLS
+                    authenticates the server and encrypts the connection;
+                    HTTP/3 carries HTTP over QUIC instead of TCP.
                 </li>
 
                 <li>
-                    The browser sends an
-                    HTTP request to the server.
+                    The client sends an HTTP request with a method, target,
+                    headers, and sometimes a request body.
                 </li>
 
                 <li>
-                    The server decides whether
-                    to return a file, redirect
-                    the request, or forward it
+                    The server or proxy applies routing and access rules,
+                    then serves a file, redirects, or forwards the request
                     to an application.
                 </li>
 
                 <li>
-                    The server sends an HTTP
-                    response back to the browser.
+                    A response returns with a status code, headers, and
+                    optional body. The browser uses those contents to render
+                    the page and may request additional resources.
                 </li>
             </ol>
+            <p>
+                A page usually requires multiple requests, for example for
+                stylesheets, scripts, fonts, and images. Caching, connection
+                reuse, compression, and resource prioritization reduce repeated
+                work and perceived load time.
+            </p>
         </section>
 
         <section>
@@ -98,10 +104,11 @@
                 static and dynamic.
             </p>
 
+            <div class="table-scroll" role="region" aria-label="Static and dynamic content comparison" tabindex="0">
             <table>
                 <tr>
-                    <th>Static Content</th>
-                    <th>Dynamic Content</th>
+                    <th scope="col">Static Content</th>
+                    <th scope="col">Dynamic Content</th>
                 </tr>
 
                 <tr>
@@ -138,17 +145,18 @@
                     </td>
                 </tr>
             </table>
+            </div>
         </section>
 
         <section>
             <h2>How Web Servers Handle Multiple Users</h2>
 
             <p>
-                Popular websites can receive
-                requests from many users at
-                the same time. Web servers
-                use different approaches
-                to manage these connections.
+                Busy services need to handle many requests without exhausting
+                memory, CPU, or network capacity. A server may use processes,
+                threads, or an event loop; operating systems, configuration,
+                and workload all influence real performance, so a single
+                architecture is not automatically best for every application.
             </p>
 
             <ul>
@@ -172,10 +180,12 @@
             </ul>
 
             <p>
-                Nginx is known for its
-                event-driven architecture,
-                while Apache supports different
-                processing models.
+                Horizontal scaling adds instances behind a load balancer.
+                Caches can avoid repeated application work, while a CDN can
+                serve static content from a nearby edge location
+                (<a href="reference.html#cdn">CDN overview</a>). These
+                techniques improve capacity and resilience but add operational
+                complexity, such as cache invalidation and health monitoring.
             </p>
         </section>
 
@@ -183,13 +193,11 @@
             <h2>Web Server Security</h2>
 
             <p>
-                Security is important because
-                web servers communicate with
-                users and sometimes handle
-                private information.
-                HTTPS uses TLS encryption
-                to help protect data
-                during communication.
+                Security applies to the whole request path, not only to HTTPS.
+                TLS protects data in transit and helps clients authenticate
+                the server, but it does not make an application or stored data
+                safe by itself. Secure configuration, timely patches, least
+                privilege, and careful handling of user input are also needed.
             </p>
 
             <h3>Common Security Practices</h3>
@@ -200,6 +208,8 @@
                 <li>Protecting sensitive files</li>
                 <li>Monitoring server logs</li>
                 <li>Controlling user access</li>
+                <li>Keeping secrets and private files outside public paths</li>
+                <li>Using security headers and reviewing access logs</li>
             </ul>
         </section>
 

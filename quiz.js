@@ -1,29 +1,29 @@
-// Correct answers for the 10 questions
+// Correct answers for the web-server questions, keyed by form field name.
 const answers = {
-    q1: ["html"],
-    q2: ["url"],
+    q1: ["http"],
+    q2: ["dns"],
     q3: ["b"],
     q4: ["a"],
-    q5: ["c"],
+    q5: ["b"],
     q6: ["a", "b", "c"],
     q7: ["b"],
     q8: ["a"],
     q9: ["c"],
-    q10: ["b"]
+    q10: ["a"]
 };
 
 // Correct answers shown after submitting
 const correctAnswers = [
-    "HTML",
-    "URL",
-    "Display websites",
-    "Rendering engine",
     "HTTP",
-    "Bookmarks, Tabs, Browsing history",
-    "JavaScript",
-    "Storing reusable website resources",
+    "DNS",
+    "Return requested resources to clients",
+    "DNS",
+    "HTTP",
+    "Serving static files, forwarding requests to an application, caching content",
+    "Forwarding client requests to origin servers",
+    "Delivering cacheable content from locations closer to users",
     "Find IP addresses for domain names",
-    "Encrypted communication"
+    "Encrypted communication and server authentication"
 ];
 
 // Get the HTML elements

@@ -4,25 +4,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trace web-server development from the first web server to modern open-source and commercial platforms.">
     <title>History of Web Servers</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>History of Web Servers</h1>
-        <p>How Web Server Technology Developed</p>
+    <!-- A shared header and navigation keep the experience consistent on every page. -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="index.html">Web Servers Explained</a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="Topic1.html" aria-current="page">History</a>
+                <a href="Topic2.html">How It Works</a>
+                <a href="concepts.html">Key Concepts</a>
+                <a href="reference.html">References</a>
+                <a href="about.html">About Me</a>
+                <a href="Quiz.html">Quiz</a>
+            </nav>
+        </div>
     </header>
-
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="Topic1.html">History</a>
-        <a href="Topic2.html">How Web Servers Work</a>
-        <a href="concepts.html">Key Concepts</a>
-        <a href="reference.html">References</a>
-        <a href="about.html">About Me</a>
-    </nav>
 
     <main>
 
@@ -30,15 +33,16 @@
             <h2>Introduction</h2>
 
             <p>
-                Web servers have been an important
-                part of the internet since the early
-                development of the World Wide Web.
-                During the beginning, web servers
-                were mainly used to receive requests
-                and deliver documents to users.
-                Over time, web servers developed
-                more features to support larger
-                websites and more internet traffic.
+                Web-server history follows the growth of the Web itself.
+                Early software served documents from a single computer;
+                later systems had to support millions of concurrent requests,
+                encrypted connections, application code, and globally
+                distributed content. The changes were driven by both new
+                capabilities and the practical limits of growing traffic.
+                See the
+                <a href="reference.html#cern">CERN history</a> and
+                <a href="reference.html#apache-history">Apache project history</a>
+                for primary-source timelines.
             </p>
         </section>
 
@@ -46,19 +50,20 @@
             <h2>The Beginning of Web Servers</h2>
 
             <p>
-                One of the important early web
-                servers was NCSA httpd. It helped
-                websites respond to HTTP requests
-                and deliver information.
+                Tim Berners-Lee created the first Web server at CERN
+                around 1990 to make documents available through the
+                emerging World Wide Web. The early model was direct:
+                a client requested a document and the machine hosting
+                it returned the file over HTTP.
             </p>
 
             <p>
-                Rob McCool was one of the main
-                developers of NCSA httpd.
-                After he left NCSA in 1994,
-                development slowed down.
-                This eventually led to the
-                creation of Apache HTTP Server.
+                As the Web spread beyond research institutions, the
+                National Center for Supercomputing Applications (NCSA)
+                developed NCSA HTTPd. Rob McCool was a principal author.
+                When development slowed, administrators who depended on
+                the server began sharing fixes and enhancements rather
+                than maintaining isolated local copies.
             </p>
         </section>
 
@@ -66,29 +71,30 @@
             <h2>Apache HTTP Server</h2>
 
             <p>
-                In February 1995, a group of
-                webmasters started working
-                together to improve NCSA httpd.
-                Their work became the Apache
-                HTTP Server project.
+                In 1995, a group of webmasters assembled patches for
+                NCSA HTTPd into a coordinated release. That collaboration
+                became the Apache HTTP Server project. Apache 1.0 was
+                released in December 1995, turning a collection of local
+                improvements into a maintainable, community-developed
+                server, as described in the
+                <a href="reference.html#apache-history">Apache project's history</a>.
             </p>
 
             <p>
-                Apache 0.6.2 was released in
-                April 1995, and Apache 1.0
-                was released in December 1995.
-                Apache became an important
-                example of open-source software
-                development.
+                Apache's modular configuration and broad platform support
+                made it adaptable to many hosting environments. Its
+                continuing development illustrates how a server can
+                evolve through compatible modules and a large open-source
+                community, rather than a single fixed implementation.
             </p>
 
             <h3>Important Apache Features</h3>
 
             <ul>
                 <li>Open-source development</li>
-                <li>Support for website hosting</li>
-                <li>Configurable server features</li>
-                <li>Support for HTTP communication</li>
+                <li>Modular features and configurable request handling</li>
+                <li>Compatibility with a wide range of operating systems</li>
+                <li>Community maintenance and documented releases</li>
             </ul>
         </section>
 
@@ -96,19 +102,22 @@
             <h2>The Development of Nginx</h2>
 
             <p>
-                Nginx was originally created
-                by Igor Sysoev. It became known
-                for its event-driven design,
-                which allows it to manage
-                many connections efficiently.
+                Igor Sysoev began developing Nginx in 2002 to address
+                the C10K challenge: serving very large numbers of
+                simultaneous connections efficiently. It became publicly
+                available in 2004. Its event-driven architecture made it
+                useful both for serving files and for sitting in front of
+                application servers as a reverse proxy. See the
+                <a href="reference.html#nginx">official Nginx documentation</a>
+                for its server and proxy capabilities.
             </p>
 
             <p>
-                Nginx can work as a web server,
-                reverse proxy, load balancer,
-                and content cache.
-                It is an important part of
-                modern web infrastructure.
+                Nginx reflects a broader shift: a web server may now be
+                one component in a layered delivery system. A reverse proxy
+                can distribute work across application servers, while
+                caches and CDNs keep frequently requested resources closer
+                to users.
             </p>
         </section>
 
@@ -116,60 +125,66 @@
             <h2>Other Web Server Technologies</h2>
 
             <p>
-                Web server technology continued
-                to develop with software such
-                as Microsoft IIS, LiteSpeed,
-                Caddy, and Node.js.
+                Different platforms serve different needs. Apache and
+                Nginx remain widely used; Microsoft IIS integrates with
+                Windows environments; Caddy emphasizes automatic HTTPS.
+                Node.js is a JavaScript runtime that can host HTTP server
+                applications, rather than a single web-server product.
+                These categories overlap, so a site's architecture may
+                combine several of them.
             </p>
 
+            <div class="table-scroll" role="region" aria-label="Web server technologies" tabindex="0">
             <table>
                 <tr>
-                    <th>Technology</th>
-                    <th>Description</th>
+                    <th scope="col">Technology</th>
+                    <th scope="col">Description</th>
                 </tr>
 
                 <tr>
                     <td>Apache</td>
                     <td>
-                        Open-source web server
-                        developed from the
-                        NCSA httpd project.
+                        Open-source web server project built through
+                        community collaboration and modular development.
                     </td>
                 </tr>
 
                 <tr>
                     <td>Nginx</td>
                     <td>
-                        Event-driven web server
-                        designed to handle
-                        many connections.
+                        Event-driven web server and reverse proxy used
+                        to serve and route web traffic.
                     </td>
                 </tr>
 
                 <tr>
                     <td>Microsoft IIS</td>
                     <td>
-                        Microsoft's web server
-                        platform for Windows.
+                        Microsoft's web-server platform for Windows.
                     </td>
                 </tr>
 
                 <tr>
                     <td>Caddy</td>
                     <td>
-                        Open-source web server
-                        known for automatic HTTPS.
+                        Open-source web server with automatic HTTPS
+                        certificate management.
                     </td>
                 </tr>
 
                 <tr>
                     <td>Node.js</td>
                     <td>
-                        JavaScript runtime that
-                        can create HTTP servers.
+                        JavaScript runtime that can host HTTP applications.
                     </td>
                 </tr>
             </table>
+            </div>
+            <p>
+                No single server is best for every workload. Selection depends
+                on application compatibility, operational expertise, performance
+                needs, and how the server fits into the wider delivery system.
+            </p>
         </section>
 
         <section>

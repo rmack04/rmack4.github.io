@@ -3,19 +3,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How Web Browsers Work</title>
+  <meta name="description" content="A research guide to web servers: their history, how requests are handled, and the technologies behind modern websites.">
+  <title>Web Servers Explained</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html">🌐 Web Browsers Explained</a>
+      <a class="brand" href="index.html">Web Servers Explained</a>
 
       <nav aria-label="Main navigation">
-        <a href="index.html">Home</a>
+        <a href="index.html" aria-current="page">Home</a>
         <a href="Topic1.html">History</a>
-        <a href="Topic2.html">How Browsers Work</a>
+        <a href="Topic2.html">How It Works</a>
         <a href="concepts.html">Key Concepts</a>
         <a href="reference.html">References</a>
         <a href="about.html">About Me</a>
@@ -26,25 +27,27 @@
 
   <main class="container">
     <section class="hero">
-      <h1>How Web Browsers Work</h1>
+      <h1>How Web Servers Work</h1>
       <p>
-        A beginner-friendly introduction to the
-        software that helps us explore the World Wide Web.
+        A research guide to the software that receives web requests
+        and delivers the pages, data, and media used across the internet.
       </p>
     </section>
 
     <section class="panel" id="featured-topic">
       <h2>Introduction / Abstract</h2>
       <p>
-        Web browsers are applications that help people
-        visit websites, read information, watch videos,
-        and interact with online services.
+        A web server is the software and infrastructure that responds
+        when a browser or another client asks for a resource. The response
+        might be a saved file, a redirect, or content created by an application.
+        Understanding servers connects the visible webpage to the network,
+        protocols, and systems that make it available.
       </p>
 
       <p>
-        <strong>Key Terms:</strong>
-        Browser, HTML, CSS, HTTP, URL,
-        JavaScript, and DOM.
+        <strong>Research focus:</strong>
+        web-server history, request handling, HTTP and HTTPS, static and
+        dynamic content, reverse proxies, and content delivery networks.
       </p>
     </section>
 
@@ -53,18 +56,18 @@
 
       <div class="card-grid">
         <a class="topic-card" href="Topic1.html">
-          <h3>1. Topic 1</h3>
-          <p>How web browsers developed over time.</p>
+          <h3>1. History of Web Servers</h3>
+          <p>From early web software to Apache, Nginx, and modern infrastructure.</p>
         </a>
 
         <a class="topic-card" href="Topic2.html">
-          <h3>2. Topic 2</h3>
-          <p>How a browser displays a website.</p>
+          <h3>2. How Web Servers Work</h3>
+          <p>Follow a request from DNS lookup through the server response.</p>
         </a>
 
         <a class="topic-card" href="concepts.html">
           <h3>3. Key Concepts</h3>
-          <p>Seven important web development terms.</p>
+          <p>Understand the protocols and architecture used to serve websites.</p>
         </a>
 
         <a class="topic-card" href="reference.html">
@@ -78,19 +81,20 @@
         </a>
 
         <a class="topic-card" href="Quiz.html">
-          <h3>6. Web Browser Quiz</h3>
+          <h3>6. Web Server Quiz</h3>
           <p>Test your knowledge with the 10-question quiz.</p>
         </a>
       </div>
     </section>
 
     <section class="panel">
-      <h2>Browser Basics</h2>
+      <h2>Server Basics</h2>
       <img src="browser-diagram.svg"
-           alt="Browser communicating with a web server">
+           alt="A browser sends an HTTP request to a web server, which returns a website response">
       <p>
-        A browser sends a request to a web server,
-        receives information, and displays the web page.
+        At a high level, a client requests a resource and a server returns
+        a response. Select the research pages above for the full sequence
+        and the infrastructure that supports it.
       </p>
     </section>
   </main>
